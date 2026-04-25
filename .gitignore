@@ -1,0 +1,10 @@
+Dataset/zomato.csv
+dataenv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+.env
+Dataset/
